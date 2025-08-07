@@ -1,3 +1,12 @@
+.kni{
+    float: right;
+}
+*{
+    background-color: bisque;
+}
 header{
-    
+    font-size: 30px;
+    font-style: italic;
+    text-shadow: 15px 15px 15px;
+    text-decoration-thickness: 50px;
 }
